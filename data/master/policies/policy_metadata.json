@@ -1,0 +1,26 @@
+[
+  {
+    "policy_type": "Individual Health",
+    "room_rent_cap": "1% of Sum Insured",
+    "ped_waiting_period": "Configured per policy",
+    "metadata_filter": {
+      "policy_type": "Individual Health"
+    }
+  },
+  {
+    "policy_type": "Senior Citizen",
+    "room_rent_cap": "1% of Sum Insured",
+    "ped_waiting_period": "Configured per policy",
+    "metadata_filter": {
+      "policy_type": "Senior Citizen"
+    }
+  },
+  {
+    "policy_type": "Critical Illness",
+    "room_rent_cap": "Configured per policy",
+    "ped_waiting_period": "Configured per policy",
+    "metadata_filter": {
+      "policy_type": "Critical Illness"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "laparoscopic_cholecystectomy": {
+    "procedure_code": "PROC-LAP-CHOLE",
+    "reference_tariff_inr": 65000.0
+  },
+  "appendectomy": {
+    "procedure_code": "PROC-APP-001",
+    "reference_tariff_inr": 55000.0
+  },
+  "medical_management": {
+    "procedure_code": "PROC-MED-PNEU",
+    "reference_tariff_inr": 45000.0
+  }
+}

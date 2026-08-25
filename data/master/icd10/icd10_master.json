@@ -1,0 +1,26 @@
+{
+  "K80.00": {
+    "description": "Calculus of gallbladder without cholecystitis",
+    "common_procedures": [
+      "Laparoscopic Cholecystectomy"
+    ]
+  },
+  "K80.0": {
+    "description": "Calculus of gallbladder with acute cholecystitis",
+    "common_procedures": [
+      "Laparoscopic Cholecystectomy"
+    ]
+  },
+  "K35.80": {
+    "description": "Acute appendicitis",
+    "common_procedures": [
+      "Appendectomy"
+    ]
+  },
+  "J18.9": {
+    "description": "Community acquired pneumonia",
+    "common_procedures": [
+      "Medical management"
+    ]
+  }
+}
